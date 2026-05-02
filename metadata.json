@@ -1,0 +1,6 @@
+{
+  "name": "VOXEL HUNTER",
+  "description": "A 3D voxel-style hide and seek game across 5 unique levels: Office, City, Stadium, Jungle, and Desert.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
