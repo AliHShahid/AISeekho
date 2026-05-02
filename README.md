@@ -2,19 +2,18 @@
 <img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
 </div>
 
-# Run and deploy your AI Studio app
+VOXEL HUNTER – 3D AI-Powered Hide & Seek!
+I built a browser-based 3D tactical game where the player acts as a hunter tracking down intelligent AI hiders. The goal is simple: find and capture all targets before the timer runs out—but the AI has other plans!
 
-This contains everything you need to run your app locally.
+What makes it interesting?
+Instead of static targets, the hiders use procedural pathfinding and cover-logic. They don't just run; they hide behind obstacles to break your line of sight, making every hunt unpredictable and challenging.
 
-View your app in AI Studio: https://ai.studio/apps/280d0cd6-6f47-4061-bf94-5cf98d3ed51e
+Built With:
+3D Engine: React Three Fiber & Three.js
+Frontend: React & Vite
+Styling: Tailwind CSS
+Animations: motion/react
+Icons: Lucide React
 
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Play the game here:
+https://voxel-hunter-473010003447.asia-southeast1.run.app/ 
